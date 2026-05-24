@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>E-Commerce Website</h1>
+
+    <div class="products">
+
+        <div class="card">
+            <h2>Headphone</h2>
+            <p>₹1500</p>
+            <button onclick="addToCart('Headphone',1500)">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="card">
+            <h2>Smart Watch</h2>
+            <p>₹2500</p>
+            <button onclick="addToCart('Smart Watch',2500)">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="card">
+            <h2>Shoes</h2>
+            <p>₹3000</p>
+            <button onclick="addToCart('Shoes',3000)">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="card">
+            <h2>Bluetooth Speaker</h2>
+            <p>₹2000</p>
+            <button onclick="addToCart('Bluetooth Speaker',2000)">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="card">
+            <h2>Mobile Case</h2>
+            <p>₹500</p>
+            <button onclick="addToCart('Mobile Case',500)">
+                Add to Cart
+            </button>
+        </div>
+
+    </div>
+
+    <div class="cart">
+        <h2>Cart</h2>
+
+        <ul id="cartItems"></ul>
+
+        <h3 id="total">Total: ₹0</h3>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
